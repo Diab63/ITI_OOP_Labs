@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1762877857 source:d:\day2_3\main.cpp
+	<iostream>
+	<iomanip>
+
+1764696365 source:d:\lab 2\day2_3\main.cpp
+	<iostream>
+	<iomanip>
+

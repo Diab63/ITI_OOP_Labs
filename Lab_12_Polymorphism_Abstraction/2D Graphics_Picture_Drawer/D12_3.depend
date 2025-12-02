@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1764681947 source:d:\d12_3\main.cpp
+	<iostream>
+	<graphics.h>
+

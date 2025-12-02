@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1763384813 source:d:\day_6_3\main.cpp
+	<iostream>
+	<conio.h>
+	<windows.h>
+
